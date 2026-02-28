@@ -16,7 +16,7 @@
 	<repositories>
 		<repository>
 			<id>github</id>
-			<url>https://maven.pkg.github.com/TiJaWo68/utils</url>
+			<url>https://maven.pkg.github.com/DE-IN-PACS/utils</url>
 		</repository>
 	</repositories>
 	<dependencies>
